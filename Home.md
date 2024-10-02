@@ -1,4 +1,4 @@
-## Summary
+## SAP Cloud SDK for AI for java
 
 * Integrate chat completion into your business applications.
 
