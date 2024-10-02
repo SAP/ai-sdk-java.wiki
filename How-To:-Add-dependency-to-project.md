@@ -12,7 +12,7 @@ Options:
   Download repository for a specific branch, tag or `main` by default. Compile the project locally.
   Let Maven install the compiled code to local Maven repository.
 
-* **Use SNAPSHOT Version**
+* **Use SNAPSHOT Version** (internal only)
 
   Connect to SAP Common Artifactory, by adjusting the local user `settings.xml` file.
   SNAPSHOT releases are done with inconsistent schedule / on demand.
@@ -25,7 +25,7 @@ Options:
   
   </details>
   
-  <details><summary>Step 2: Locate and alter the `~/.m2/settings.xml` file to feature the credentials.</summary>
+  <details><summary>Step 2: Locate and alter the <code>~/.m2/settings.xml</code> file to feature the credentials.</summary>
   
   The `settings.xml` file defines server credentials globally and repository URLs according to profile `artifactory.common` (active by default):
     
