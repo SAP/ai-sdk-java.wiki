@@ -1,5 +1,23 @@
 This guide explains how to integrate the _SAP Cloud SDK for AI_ into your Java project.
 
+In `pom.xml` add the necessary dependencies as you see fit.
+```xml
+  <dependencies>
+    <!-- scope "compile" -->
+    <dependency>
+      <groupId>com.sap.ai.sdk</groupId>
+      <artifactId>core</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>com.sap.ai.sdk.foundationmodels</groupId>
+      <artifactId>openai</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>com.sap.ai.sdk</groupId>
+      <artifactId>orchestration</artifactId>
+    </dependency>
+```
+
 Options:
 
 * **~Released artifacts on Maven Central~**
