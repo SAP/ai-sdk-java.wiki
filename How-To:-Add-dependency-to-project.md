@@ -24,3 +24,42 @@ Options:
   ![image](https://github.com/user-attachments/assets/b8797ac5-75d3-430c-95e0-39782c4afe06)
   
   </details>
+  
+  <details><summary>Step 2: Locate and alter the `~/.m2/settings.xml` file to feature the credentials.</summary>
+  
+  The `settings.xml` file defines server credentials globally and repository URLs according to profile `artifactory.common` (active by default):
+    
+  ```xml
+  <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+  xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 http://maven.apache.org/xsd/settings-1.0.0.xsd">
+    <servers>
+        <server>
+            <username>[D/I number]</username>
+            <password>[token ~64chars]</password>
+            <id>artifactory-common</id>
+        </server>
+    </servers>
+    <profiles>
+        <profile>
+            <id>artifactory.common</id>
+            <pluginRepositories>
+                <pluginRepository>
+                    <id>artifactory-common</id>
+                    <url>https://common.repositories.cloud.sap/artifactory/build-snapshots-cloudsdk/</url>
+                </pluginRepository>
+            </pluginRepositories>
+            <repositories>
+                <repository>
+                    <id>artifactory-common</id>
+                    <url>https://common.repositories.cloud.sap/artifactory/build-snapshots-cloudsdk/</url>
+                </repository>
+            </repositories>
+        </profile>
+    </profiles>
+    <activeProfiles>
+        <activeProfile>artifactory.common</activeProfile>
+    </activeProfiles>
+  </settings>
+  ```
+  
+  </details>
